@@ -33,7 +33,6 @@ Run:
     ./ut
 
 
-
 ## Task2: Account Balance
 
 Account/Balance Model Simulation in C
@@ -57,11 +56,12 @@ HOW IT WORKS:
 4. After each transaction, all balances are displayed.
 
 COMPILATION:
-    gcc account_account_model_simulation.c -o abs
+------------
+    gcc account_model_simulation.c -o abs -lcrypto
 
 Run:
+----------
     ./abs
-
 
 
 ### Question Two
@@ -94,9 +94,13 @@ Deliverables you can produce from this:
    * Discuss how increasing difficulty affects attempts/time (empirical data from runs).
    * Mention optimizations or limitations (single-threaded, deterministic nonce, CPU-bound).
 
-COMPILATION:
-  gcc mining_sim.c -o ms -lcrypto -Wno-deprecated-declarations
 
+COMPILATION:
+------------
+    gcc mining_sim.c -o ms -lcrypto -Wno_deprecated-declaration
 
 Run:
-  ./ms
+----------
+    ./ms
+
+    
